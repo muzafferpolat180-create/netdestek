@@ -446,10 +446,6 @@ section{
 .refs img:hover {
     transform: translateY(-8px);
     box-shadow: 0 28px 60px rgba(15, 23, 42, .14);
-
-.refs img:hover{
-    transform:translateY(-8px);
-    box-shadow:0 28px 60px rgba(15,23,42,.14);
 }
 
 .ref-text{
@@ -587,7 +583,7 @@ footer{
 }
 
 /* Sol Blok Kapsayıcı Tasarım */
-.footer-brand {
+.footer-about {
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -605,7 +601,7 @@ footer{
 }
 
 /* Sloganın font rengi ve okunurluğu iyileştirildi */
-.footer-brand p {
+.footer-about p {
     color: #b6c3de;
     font-size: 15px;
     line-height: 1.7;
@@ -895,7 +891,7 @@ footer a:hover{
         gap:40px;
     }
 
-    .footer-brand {
+    .footer-about {
         grid-column: span 2; /* Logoyu ve sosyal medyayı tam genişlik yapıp ortaladık */
         align-items: center;
         text-align: center;
@@ -1016,7 +1012,7 @@ footer a:hover{
         text-align:center;
     }
     
-    .footer-brand {
+    .footer-about {
         grid-column: span 1;
     }
 }
