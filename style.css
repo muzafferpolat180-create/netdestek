@@ -443,6 +443,12 @@ section{
     padding: 10px;
 }
 
+/* Medya Canlı ve Kocaman logoları */
+.refs img:nth-child(5),
+.refs img:nth-child(6) {
+    padding: 5px;
+}
+
 .refs img:hover {
     transform: translateY(-8px);
     box-shadow: 0 28px 60px rgba(15, 23, 42, .14);
