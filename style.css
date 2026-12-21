@@ -428,6 +428,9 @@ section{
 
 .refs img{
     width:230px;
+    height:140px;
+    object-fit:contain;
+    box-sizing:border-box;
     background:#fff;
     padding:28px;
     border-radius:22px;
