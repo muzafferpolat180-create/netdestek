@@ -418,18 +418,34 @@ section{
     REFERANSLAR
 ==========================================================*/
 
-.refs{
- .refs img{
-    width:230px;
-    height:140px;
-    object-fit:contain;
-    box-sizing:border-box;
-    background:#fff;
-    padding:28px;
-    border-radius:22px;
-    box-shadow:0 18px 45px rgba(15,23,42,.08);
-    transition:.35s;
+.refs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
 }
+
+.refs img {
+    width: 230px;
+    height: 140px;
+    object-fit: contain;
+    box-sizing: border-box;
+    background: #fff;
+    padding: 28px;
+    border-radius: 22px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, .08);
+    transition: .35s;
+}
+
+/* Akay logosu */
+.refs img:nth-child(3) {
+    padding: 10px;
+}
+
+.refs img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 60px rgba(15, 23, 42, .14);
 
 .refs img:hover{
     transform:translateY(-8px);
