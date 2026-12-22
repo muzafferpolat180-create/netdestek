@@ -121,7 +121,8 @@ const counterObserver = new IntersectionObserver((entries) => {
     });
 
 }, {
-    threshold: .4
+    threshold: 0.1,
+    rootMargin: "0px 0px -40px 0px"
 });
 
 counters.forEach(counter => {
