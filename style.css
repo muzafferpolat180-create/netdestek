@@ -352,6 +352,59 @@ section{
     gap:28px;
 }
 
+/* Hizmet kartları: detaylı hizmet listesini rahat okutmak için */
+#hizmetler .cards{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    align-items:stretch;
+}
+
+#hizmetler .card{
+    text-align:left;
+    padding:34px 28px;
+}
+
+#hizmetler .card i{
+    margin-left:0;
+    margin-right:0;
+}
+
+#hizmetler .card h3{
+    font-size:23px;
+    line-height:1.35;
+    min-height:62px;
+}
+
+.service-list{
+    list-style:none;
+    margin-top:18px;
+    padding:0;
+    text-align:left;
+}
+
+.service-list li{
+    position:relative;
+    padding:8px 0 8px 19px;
+    border-bottom:1px solid #edf1f7;
+    color:#526176;
+    font-size:14px;
+    line-height:1.55;
+}
+
+.service-list li:last-child{
+    border-bottom:0;
+}
+
+.service-list li::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:17px;
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:#2d8cf0;
+}
+
 .card{
     background:#fff;
     border-radius:24px;
