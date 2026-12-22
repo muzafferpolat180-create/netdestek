@@ -165,6 +165,11 @@ window.addEventListener("scroll", () => {
 
     });
 
+    // Adres çubuğundaki bölüm bağlantısını görünür bölümle eşitle.
+    if (current && window.location.hash !== "#" + current) {
+        history.replaceState(null, "", "#" + current);
+    }
+
 });
 
 /* =====================================================
