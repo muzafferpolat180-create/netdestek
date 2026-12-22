@@ -30,18 +30,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const progress = document.getElementById("progress-bar");
 
-    window.addEventListener("scroll", () => {
+    if (progress) {
+        window.addEventListener("scroll", () => {
+            const total =
+                document.documentElement.scrollHeight -
+                window.innerHeight;
 
-        const total =
-            document.documentElement.scrollHeight -
-            window.innerHeight;
+            const current =
+                total > 0 ? (window.scrollY / total) * 100 : 0;
 
-        const current =
-            (window.scrollY / total) * 100;
-
-        progress.style.width = current + "%";
-
-    });
+            progress.style.width = current + "%";
+        });
+    }
 
     /* ==========================
        BACK TO TOP
