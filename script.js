@@ -165,14 +165,8 @@ window.addEventListener("scroll", () => {
 
     });
 
-    // Ana sayfadayken URL temiz kalsın; diğer bölümlerde bölüm bağlantısını göster.
-    if (current === "anasayfa") {
-        if (window.location.hash) {
-            history.replaceState(null, "", window.location.pathname + window.location.search);
-        }
-    } else if (current && window.location.hash !== "#" + current) {
-        history.replaceState(null, "", "#" + current);
-    }
+    // Bölümler arasında gezinirken adres çubuğuna # bölüm etiketi yazma.
+
 
 });
 
