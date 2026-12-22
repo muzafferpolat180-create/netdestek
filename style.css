@@ -1388,10 +1388,10 @@ footer a:hover{
 .hero h1{color:#fff;text-shadow:0 3px 24px rgba(0,0,0,.25);}
 .hero p{color:rgba(255,255,255,.94);text-shadow:0 2px 12px rgba(0,0,0,.25);}
 .hero .badge{
-    background:rgba(219,234,254,.16);
+    background:#2d7ef7;
     color:#fff;
-    border-color:rgba(255,255,255,.28);
-    box-shadow:none;
+    border-color:#2d7ef7;
+    box-shadow:0 18px 40px rgba(45,126,247,.30);
     backdrop-filter:blur(8px);
 }
 .hero .hero-stats{max-width:900px;}
