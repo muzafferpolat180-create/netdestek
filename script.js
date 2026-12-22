@@ -165,8 +165,12 @@ window.addEventListener("scroll", () => {
 
     });
 
-    // Adres çubuğundaki bölüm bağlantısını görünür bölümle eşitle.
-    if (current && window.location.hash !== "#" + current) {
+    // Ana sayfadayken URL temiz kalsın; diğer bölümlerde bölüm bağlantısını göster.
+    if (current === "anasayfa") {
+        if (window.location.hash) {
+            history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+    } else if (current && window.location.hash !== "#" + current) {
         history.replaceState(null, "", "#" + current);
     }
 
