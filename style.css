@@ -716,6 +716,21 @@ footer h4::after{
     display:block;
     margin-top:10px;
     border-radius:30px;
+    transform-origin:left center;
+    animation:footerUnderline 1.1s ease-out both;
+}
+
+@keyframes footerUnderline{
+    from{
+        width:0;
+        opacity:.35;
+        transform:translateX(-8px);
+    }
+    to{
+        width:35px;
+        opacity:1;
+        transform:translateX(0);
+    }
 }
 
 footer ul{
