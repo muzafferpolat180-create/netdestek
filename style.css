@@ -1419,3 +1419,43 @@ footer a:hover{
     .hero .stat-box{padding:18px 10px;}
     .hero .stat-box h2,.hero .stat-box h3{font-size:34px;}
 }
+
+
+/* Social media icons: larger, always-on brand colors */
+.footer-socials{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:14px;
+    margin-top:18px;
+}
+.footer-socials a{
+    width:54px;
+    height:54px;
+    min-width:54px;
+    border:0;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff !important;
+    font-size:26px;
+    padding:0 !important;
+    box-shadow:0 8px 20px rgba(0,0,0,.22);
+    transition:transform .25s ease, box-shadow .25s ease, filter .25s ease;
+}
+.footer-socials a:hover{
+    color:#fff !important;
+    transform:translateY(-5px) scale(1.06);
+    padding:0 !important;
+    filter:brightness(1.12);
+    box-shadow:0 13px 26px rgba(0,0,0,.28);
+}
+.footer-socials a.social-facebook{background:#1877F2;}
+.footer-socials a.social-instagram{background:linear-gradient(45deg,#feda75 0%,#fa7e1e 25%,#d62976 55%,#962fbf 78%,#4f5bd5 100%);}
+.footer-socials a.social-linkedin{background:#0A66C2;}
+.footer-socials a.social-whatsapp{background:#25D366;}
+@media(max-width:768px){
+    .footer-socials{justify-content:center;gap:12px;}
+    .footer-socials a{width:52px;height:52px;min-width:52px;font-size:25px;}
+}
