@@ -710,17 +710,19 @@ footer h4{
 
 footer h4::after{
     content:"";
-    width:0;
+    width:35px;
     height:3px;
     background:#2ea8ff;
     display:block;
     margin-top:10px;
     border-radius:30px;
-    transition:width .4s ease;
+    transform:scaleX(0);
+    transform-origin:center;
+    transition:transform .4s ease;
 }
 
 footer h4:hover::after{
-    width:35px;
+    transform:scaleX(1);
 }
 
 footer ul{
