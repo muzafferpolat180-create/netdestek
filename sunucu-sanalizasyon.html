@@ -48,6 +48,63 @@
   ]
 }
     </script>
+<style>
+/* NetDestek computer service page refresh */
+.service-page{background:#f7f9fd;color:#14213a}
+.service-page .service-hero{position:relative;isolation:isolate;overflow:hidden;padding:145px 0 88px;background:#07152b}
+.service-page .service-hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,16,35,.96) 0%,rgba(5,16,35,.82) 48%,rgba(5,16,35,.22) 100%),url('https://proemsecurity.com/images/server-room.webp') center 38%/cover no-repeat}
+.service-page .service-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 80% 20%,rgba(48,151,255,.22),transparent 34%)}
+.service-page .service-hero .container{max-width:1200px}
+.service-page .service-back{color:#9dccff;margin-bottom:30px}
+.service-page .service-hero .badge{display:inline-flex;background:rgba(48,133,240,.18);border:1px solid rgba(132,190,255,.35);color:#dceeff;padding:10px 16px;border-radius:30px}
+.service-page .service-hero h1{color:#fff;max-width:780px;font-size:clamp(38px,5vw,62px);line-height:1.08;margin:24px 0}
+.service-page .service-hero p{color:#d4dfef;max-width:720px;font-size:18px;line-height:1.8}
+.service-page .service-hero .hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
+.service-page .service-hero .btn{box-shadow:0 12px 28px rgba(27,112,225,.25)}
+.service-page .service-trust{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.service-page .service-trust span{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:#eaf3ff;border-radius:12px;padding:11px 15px;font-size:14px;backdrop-filter:blur(8px)}
+.service-page .service-section{padding:82px 0}
+.service-page .service-intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.service-page .service-photo{position:relative;min-height:390px;border-radius:26px;overflow:hidden;box-shadow:0 24px 55px rgba(14,35,69,.16);background:#dce7f5}
+.service-page .service-photo img{width:100%;height:100%;min-height:390px;object-fit:cover;display:block;transition:transform .7s ease}
+.service-page .service-photo:hover img{transform:scale(1.045)}
+.service-page .service-photo-label{position:absolute;left:20px;right:20px;bottom:20px;padding:18px 20px;border-radius:16px;background:rgba(7,21,43,.84);color:#fff;backdrop-filter:blur(10px)}
+.service-page .service-kicker{color:#287bd7;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.service-page .service-copy h2,.service-page .service-section-heading h2{font-size:clamp(28px,3.4vw,42px);line-height:1.2;color:#10213b;margin:12px 0 18px}
+.service-page .service-copy p{color:#53647c;line-height:1.9;font-size:16px}
+.service-page .service-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.service-page .service-feature{padding:25px 22px;background:#fff;border:1px solid #e6edf7;border-radius:19px;box-shadow:0 10px 28px rgba(17,42,78,.05);transition:transform .3s ease,box-shadow .3s ease}
+.service-page .service-feature:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(17,42,78,.11)}
+.service-page .service-feature i{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#eaf3ff;color:#2378d2;font-size:21px;margin-bottom:17px}
+.service-page .service-feature h3{font-size:18px;color:#142844;margin:0 0 9px}
+.service-page .service-feature p{font-size:14px;line-height:1.7;color:#64748b;margin:0}
+.service-page .service-process{background:#0d1b33;color:#fff}
+.service-page .service-process .service-section-heading h2{color:#fff}
+.service-page .service-process .service-kicker{color:#80c2ff}
+.service-page .service-process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.service-page .service-step{padding:26px;border:1px solid rgba(255,255,255,.13);border-radius:18px;background:rgba(255,255,255,.055)}
+.service-page .service-step b{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#267fe0;color:#fff;margin-bottom:15px}
+.service-page .service-step h3{margin:0 0 10px;color:#fff}
+.service-page .service-step p{margin:0;color:#c3d0e2;line-height:1.75;font-size:14px}
+.service-page .service-area{background:#edf4fc}
+.service-page .service-area-list{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.service-page .service-area-list span{padding:12px 18px;background:#fff;border:1px solid #dce7f5;border-radius:30px;color:#23466e;font-weight:700}
+.service-page .service-faq{max-width:900px;margin:32px auto 0}
+.service-page .service-faq details{background:#fff;border:1px solid #e3eaf4;border-radius:14px;padding:18px 22px;margin:12px 0;box-shadow:0 6px 20px rgba(15,35,65,.04)}
+.service-page .service-faq summary{cursor:pointer;font-weight:700;color:#183252}
+.service-page .service-faq p{color:#5b6b80;line-height:1.8;margin:14px 0 0}
+.service-page .service-final-cta{padding:66px 0;background:linear-gradient(120deg,#1769c2,#102b52);color:#fff;text-align:center}
+.service-page .service-final-cta h2{color:#fff;font-size:clamp(28px,3.5vw,42px);margin:0 0 14px}
+.service-page .service-final-cta p{color:#dceaff;max-width:700px;margin:0 auto 24px;line-height:1.8}
+.service-page .service-final-cta .btn{display:inline-flex;margin:6px}
+.service-page .service-final-cta .btn2{background:#25d366;color:#fff}
+@keyframes serviceRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.service-page .service-hero .container,.service-page .service-feature{animation:serviceRise .65s ease both}
+.service-page .service-feature:nth-child(2){animation-delay:.08s}.service-page .service-feature:nth-child(3){animation-delay:.16s}.service-page .service-feature:nth-child(4){animation-delay:.24s}
+@media(max-width:900px){.service-page .service-intro-grid{grid-template-columns:1fr}.service-page .service-feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.service-page .service-hero{padding:125px 0 65px}.service-page .service-hero:before{background-position:58% center}.service-page .service-hero p{font-size:16px}.service-page .service-section{padding:58px 0}.service-page .service-photo,.service-page .service-photo img{min-height:270px}.service-page .service-feature-grid,.service-page .service-process-grid{grid-template-columns:1fr}.service-page .service-trust span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.service-page *, .service-page *:before,.service-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body class="service-page">
 <header id="header">
@@ -67,45 +124,79 @@
     </div>
 </header>
 <main>
-    <section class="service-hero">
-        <div class="container">
-            <a class="service-back" href="index.html#hizmetler"><i class="fa-solid fa-arrow-left"></i> Tüm hizmetler</a>
-            <span class="badge">NetDestek • Beylikdüzü / İstanbul</span>
-            <h1>Beylikdüzü Sunucu Kurulumu ve Sanallaştırma</h1>
-            <p>NetDestek olarak Beylikdüzü ve İstanbul genelinde işletmelere sunucu kurulumu, yapılandırma ve sanallaştırma desteği sağlıyoruz. Windows Server ve Linux Server altyapılarını işletmenizin ihtiyaçlarına göre planlıyor; kullanıcı, yetki ve ağ kaynaklarının merkezi yönetimi için Active Directory çözümleri sunuyoruz.</p>
-            <div class="hero-buttons">
-                <a href="tel:+905421857275" class="btn"><i class="fa-solid fa-phone"></i> Hemen Ara</a>
-                <a href="https://wa.me/905421857275" target="_blank" rel="noopener" class="btn btn2">WhatsApp</a>
-            </div>
-        </div>
-    </section>
-    <section class="service-content">
-        <div class="container service-content-grid">
-            <div>
-                <div class="section-title service-section-title">
-                    <span>Hizmet kapsamı</span>
-                    <h2>Sunucu ve Sanallaştırma Hizmetlerimiz</h2>
-                    <p>Yeni sunucu kurulumu, mevcut sistemlerin yönetimi veya sanallaştırma altyapısı için işletmenize uygun çözümü birlikte belirleyelim.</p>
-                </div>
-                <p>Sunucu projelerinde mevcut donanım, kullanıcı sayısı, uygulamalar ve yedeklilik ihtiyaçları değerlendirilir. Windows Server ve Linux kurulumları, Active Directory ile merkezi kullanıcı yönetimi ve Hyper-V tabanlı sanal sunucu yapıları planlanıp yapılandırılır. Kurulu sistemlerin bakım ve yönetimi için de teknik destek sunulur.</p>
-                <ul class="service-detail-list">
-            <li>Windows Server Kurulumu ve Yapılandırması</li>
-            <li>Linux Server Kurulumu ve Yönetimi</li>
-            <li>Active Directory Kurulumu</li>
-            <li>Sunucu Sistemleri Kurulumu ve Yönetimi</li>
-            <li>Hyper-V ve Sanallaştırma Çözümleri</li>
-            <li>Sunucu ve Sanallaştırma Danışmanlığı</li>
-                </ul>
-            </div>
-            <aside class="service-contact">
-                <i class="fa-solid fa-headset"></i>
-                <h2>Teknik destek ve teklif</h2>
-                <p>Projenizi veya yaşadığınız sorunu anlatın. İhtiyacınıza uygun çözümü birlikte değerlendirelim.</p>
-                <a class="btn" href="tel:+905421857275">+90 542 185 72 75</a>
-                <a class="service-whatsapp" href="https://wa.me/905421857275" target="_blank" rel="noopener">WhatsApp'tan yazın</a>
-            </aside>
-        </div>
-    </section>
+<section class="service-hero">
+ <div class="container">
+  <a class="service-back" href="index.html#hizmetler"><i class="fa-solid fa-arrow-left"></i> Tüm hizmetler</a>
+  <span class="badge">NETDESTEK • BEYLİKDÜZÜ / İSTANBUL</span>
+  <h1>Beylikdüzü Sunucu Kurulumu ve Sanallaştırma</h1>
+  <p>İşletmenizin verilerini, kullanıcılarını ve uygulamalarını güvenilir bir sunucu altyapısında yönetin. Windows Server, Linux, Active Directory, Hyper‑V ve VMware çözümleriyle ihtiyacınıza uygun sistemler kuruyor ve yapılandırıyoruz.</p>
+  <div class="hero-buttons">
+   <a href="tel:+905421857275" class="btn"><i class="fa-solid fa-phone"></i> Hemen Ara</a>
+   <a href="https://wa.me/905421857275" target="_blank" rel="noopener" class="btn btn2"><i class="fa-brands fa-whatsapp"></i> WhatsApp'tan Ulaşın</a>
+  </div>
+  <div class="service-trust"><span><i class="fa-solid fa-server"></i> Sunucu kurulumu</span><span><i class="fa-solid fa-cubes"></i> Sanallaştırma</span><span><i class="fa-solid fa-users-gear"></i> Active Directory</span></div>
+ </div>
+</section>
+<section class="service-section">
+ <div class="container service-intro-grid">
+  <div class="service-copy">
+   <span class="service-kicker">Sunucu ve sistem altyapısı</span>
+   <h2>İşletmenizin dijital iş yükü, sağlam bir sunucu altyapısıyla yönetilir.</h2>
+   <p>Dosya paylaşımı, kullanıcı hesapları, ortak çalışma kaynakları ve kurum içi uygulamalar için doğru planlanmış bir sunucu altyapısı gerekir. NetDestek olarak mevcut sisteminizi ve ihtiyaçlarınızı değerlendirerek uygun sunucu mimarisinin kurulmasına yardımcı oluyoruz.</p>
+   <p>Fiziksel sunucu kurulumu veya mevcut donanım üzerinde sanal sunucu ortamı planlaması yapıyor; kurulum sonrası yapılandırma ve teknik destek sağlıyoruz. Beylikdüzü, Esenyurt, Büyükçekmece ve Avcılar bölgelerinde yerinde destek sunuyoruz.</p>
+  </div>
+  <div class="service-photo">
+   <img src="https://proemsecurity.com/images/server-room.webp" alt="Modern sunucu odasında sıralı sunucu kabinetleri ve veri merkezi altyapısı" loading="lazy">
+   <div class="service-photo-label"><strong>Kurumsal sunucu altyapısı</strong><br><small>Windows Server • Linux • Hyper-V • VMware</small></div>
+  </div>
+ </div>
+</section>
+<section class="service-section" style="background:#f1f6fc">
+ <div class="container">
+  <div class="service-section-heading"><span class="service-kicker">Sunucu hizmetlerimiz</span><h2>İhtiyacınıza uygun sunucu ve sanallaştırma çözümleri</h2></div>
+  <div class="service-feature-grid">
+   <article class="service-feature"><i class="fa-brands fa-windows"></i><h3>Windows Server</h3><p>Windows Server kurulumu, temel rollerin yapılandırılması ve sistem ayarlarının düzenlenmesi.</p></article>
+   <article class="service-feature"><i class="fa-brands fa-linux"></i><h3>Linux Server</h3><p>İhtiyaca uygun Linux sunucu kurulumu, temel servis ve erişim ayarlarının yapılandırılması.</p></article>
+   <article class="service-feature"><i class="fa-solid fa-users-gear"></i><h3>Active Directory</h3><p>Merkezi kullanıcı, grup, bilgisayar ve yetki yönetimi için etki alanı altyapısı kurulumu.</p></article>
+   <article class="service-feature"><i class="fa-solid fa-cubes"></i><h3>Hyper-V sanallaştırma</h3><p>Uygun donanım üzerinde sanal makinelerin ve sanal ağ bileşenlerinin planlanması.</p></article>
+   <article class="service-feature"><i class="fa-solid fa-layer-group"></i><h3>VMware çözümleri</h3><p>İhtiyaca ve mevcut lisans/donanım koşullarına uygun VMware sanallaştırma yapılandırması.</p></article>
+   <article class="service-feature"><i class="fa-solid fa-folder-tree"></i><h3>Dosya ve paylaşım sunucusu</h3><p>Ortak klasörler, erişim izinleri ve departman bazlı dosya paylaşım yapısının düzenlenmesi.</p></article>
+   <article class="service-feature"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Sunucu bakım ve yönetimi</h3><p>Mevcut sunucuların kontrolü, yapılandırma incelemesi ve sorun giderme desteği.</p></article>
+   <article class="service-feature"><i class="fa-solid fa-diagram-project"></i><h3>Altyapı danışmanlığı</h3><p>Kullanıcı sayısı, uygulamalar, kapasite ve büyüme ihtiyacına göre çözüm planlaması.</p></article>
+  </div>
+ </div>
+</section>
+<section class="service-section service-process">
+ <div class="container">
+  <div class="service-section-heading"><span class="service-kicker">Çalışma sürecimiz</span><h2>Sunucu projesini nasıl planlıyoruz?</h2></div>
+  <div class="service-process-grid">
+   <article class="service-step"><b>01</b><h3>İhtiyaç analizi</h3><p>Kullanıcı sayısı, uygulamalar, depolama ve erişim gereksinimlerini değerlendiriyoruz.</p></article>
+   <article class="service-step"><b>02</b><h3>Mimari ve kurulum planı</h3><p>Fiziksel veya sanal sunucu yapısını, kaynak ihtiyacını ve rol dağılımını planlıyoruz.</p></article>
+   <article class="service-step"><b>03</b><h3>Kurulum ve kontrol</h3><p>Onaylanan yapılandırmayı uyguluyor, temel erişim ve servis kontrollerini gerçekleştiriyoruz.</p></article>
+  </div>
+ </div>
+</section>
+<section class="service-section service-area">
+ <div class="container">
+  <div class="service-section-heading"><span class="service-kicker">Hizmet bölgelerimiz</span><h2>Beylikdüzü ve çevresinde sunucu desteği</h2><p>Sunucu kurulumu, yapılandırma ve teknik destek için Beylikdüzü, Esenyurt, Büyükçekmece ve Avcılar bölgelerinde yerinde hizmet veriyoruz.</p></div>
+  <div class="service-area-list"><span>Beylikdüzü</span><span>Esenyurt</span><span>Büyükçekmece</span><span>Avcılar</span></div>
+ </div>
+</section>
+<section class="service-section">
+ <div class="container">
+  <div class="service-section-heading" style="text-align:center"><span class="service-kicker">Merak edilenler</span><h2>Sunucu ve sanallaştırma hakkında sık sorulan sorular</h2></div>
+  <div class="service-faq">
+   <details><summary>Küçük işletmeler için sunucu kurulumu gerekli mi?</summary><p>Bu ihtiyaç kullanıcı sayısına, ortak dosya ve uygulamalara, merkezi yönetim beklentisine göre değişir. Önce mevcut çalışma şekli ve ihtiyaçlar değerlendirilir.</p></details>
+   <details><summary>Active Directory ne işe yarar?</summary><p>Active Directory, uygun Windows Server altyapısında kullanıcıların, bilgisayarların, grupların ve erişim ilkelerinin merkezi olarak yönetilmesini sağlar.</p></details>
+   <details><summary>Hyper-V ile birden fazla sanal sunucu çalıştırılabilir mi?</summary><p>Donanım kaynakları ve lisans koşulları uygunsa tek bir fiziksel sunucu üzerinde birden fazla sanal makine çalıştırılabilir.</p></details>
+   <details><summary>Mevcut fiziksel sunucumu sanallaştırabilir miyim?</summary><p>Öncelikle donanım kapasitesi, kullanılan uygulamalar, depolama ve geçiş gereksinimleri incelenir. Uygunluk değerlendirmesinden sonra geçiş planı hazırlanabilir.</p></details>
+   <details><summary>Sunucu arızalarında yerinde destek alabilir miyim?</summary><p>Beylikdüzü, Esenyurt, Büyükçekmece ve Avcılar bölgelerinde yerinde destek için bizimle iletişime geçebilirsiniz.</p></details>
+  </div>
+ </div>
+</section>
+<section class="service-final-cta">
+ <div class="container"><h2>Sunucu altyapınızı birlikte planlayalım</h2><p>Yeni sunucu kurulumu, Active Directory veya sanallaştırma projeniz için NetDestek'e ulaşın.</p><a href="tel:+905421857275" class="btn"><i class="fa-solid fa-phone"></i> +90 542 185 72 75</a><a href="https://wa.me/905421857275" target="_blank" rel="noopener" class="btn btn2"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div>
+</section>
 </main>
 <!-- ================= İLETİŞİM ================= -->
 
