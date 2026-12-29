@@ -1656,3 +1656,52 @@ footer a:hover{
         line-height:1.85;
     }
 }
+
+
+/* HOMEPAGE SECTION LABELS: STRONGER EDITORIAL HEADERS */
+#referanslar .section-title span,
+#hakkimizda .section-title span{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:52px;
+    padding:14px 36px;
+    margin-bottom:24px;
+    border:1px solid rgba(45,126,247,.25);
+    border-radius:16px;
+    background:linear-gradient(135deg,#e8f2ff 0%,#d2e5ff 100%);
+    color:#1554a5;
+    font-size:16px;
+    font-weight:800;
+    letter-spacing:1.7px;
+    box-shadow:0 12px 28px rgba(37,99,235,.13),inset 0 1px 0 rgba(255,255,255,.95);
+}
+#referanslar .section-title h2,
+#hakkimizda .section-title h2{
+    font-size:clamp(38px,4.2vw,52px);
+    line-height:1.18;
+    letter-spacing:-1.2px;
+    margin-bottom:0;
+}
+#referanslar .section-title::after,
+#hakkimizda .section-title::after{
+    content:"";
+    display:block;
+    width:90px;
+    height:5px;
+    margin:24px auto 0;
+    border-radius:99px;
+    background:linear-gradient(90deg,#2ea8ff,#2563eb);
+    box-shadow:0 5px 14px rgba(37,99,235,.2);
+}
+@media(max-width:560px){
+    #referanslar .section-title span,
+    #hakkimizda .section-title span{
+        min-height:46px;
+        padding:12px 26px;
+        font-size:14px;
+        letter-spacing:1.3px;
+    }
+    #referanslar .section-title h2,
+    #hakkimizda .section-title h2{font-size:32px;}
+}
