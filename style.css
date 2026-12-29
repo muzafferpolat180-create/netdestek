@@ -1468,3 +1468,62 @@ footer a:hover{
     .footer-socials{justify-content:center;gap:12px;}
     .footer-socials a{width:52px;height:52px;min-width:52px;font-size:25px;}
 }
+
+
+/* ==========================================================
+   HOMEPAGE TRUST STRIP
+==========================================================*/
+.home-proof{
+    position:relative;
+    z-index:2;
+    padding:26px 0;
+    background:#fff;
+    border-bottom:1px solid #e7edf6;
+    box-shadow:0 14px 35px rgba(15,23,42,.045);
+}
+.home-proof-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:22px;
+}
+.home-proof-item{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:16px;
+    min-width:0;
+    padding:12px 18px;
+}
+.home-proof-item > i{
+    flex:0 0 48px;
+    width:48px;
+    height:48px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:15px;
+    color:#fff;
+    background:linear-gradient(135deg,#2ea8ff,#2563eb);
+    font-size:20px;
+    box-shadow:0 9px 20px rgba(37,99,235,.18);
+}
+.home-proof-item div{
+    display:flex;
+    flex-direction:column;
+    gap:3px;
+}
+.home-proof-item strong{
+    color:#10213d;
+    font-size:15px;
+    font-weight:800;
+}
+.home-proof-item span{
+    color:#64748b;
+    font-size:12px;
+    line-height:1.5;
+}
+@media(max-width:768px){
+    .home-proof{padding:15px 0;}
+    .home-proof-grid{grid-template-columns:1fr;gap:5px;}
+    .home-proof-item{justify-content:flex-start;padding:10px 8px;}
+}
