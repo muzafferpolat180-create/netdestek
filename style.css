@@ -1705,3 +1705,52 @@ footer a:hover{
     #referanslar .section-title h2,
     #hakkimizda .section-title h2{font-size:32px;}
 }
+
+
+/* ALL HOMEPAGE SECTION LABELS: NAVY PILL WITH WHITE TYPE */
+#hizmetler .section-title span,
+#neden .section-title span,
+#referanslar .section-title span,
+#hakkimizda .section-title span,
+#iletisim .section-title span{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:52px;
+    padding:14px 34px;
+    margin-bottom:24px;
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:14px;
+    background:linear-gradient(135deg,#172b4d 0%,#0b1428 100%);
+    color:#fff;
+    font-size:15px;
+    font-weight:800;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    box-shadow:0 12px 28px rgba(8,20,40,.20),inset 0 1px 0 rgba(255,255,255,.10);
+}
+#hizmetler .section-title span::before,
+#neden .section-title span::before,
+#referanslar .section-title span::before,
+#hakkimizda .section-title span::before,
+#iletisim .section-title span::before{
+    content:"";
+    width:7px;
+    height:7px;
+    margin-right:11px;
+    border-radius:50%;
+    background:#42b7ff;
+    box-shadow:0 0 12px rgba(66,183,255,.8);
+}
+@media(max-width:560px){
+    #hizmetler .section-title span,
+    #neden .section-title span,
+    #referanslar .section-title span,
+    #hakkimizda .section-title span,
+    #iletisim .section-title span{
+        min-height:46px;
+        padding:12px 24px;
+        font-size:13px;
+        letter-spacing:1.2px;
+    }
+}
