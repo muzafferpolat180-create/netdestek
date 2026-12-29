@@ -125,27 +125,6 @@
 @media(prefers-reduced-motion:reduce){.service-page .service-flip-inner{transition:none}}
 
 
-/* Network service flip cards */
-.service-page .service-flip-grid{perspective:1200px}
-.service-page .service-flip-card{min-width:0;min-height:190px;background:transparent;border:0;box-shadow:none;padding:0;perspective:1200px}
-.service-page .service-flip-card summary{display:block;list-style:none;cursor:pointer;height:100%;min-height:190px;outline:none}
-.service-page .service-flip-card summary::-webkit-details-marker{display:none}
-.service-page .service-flip-inner{position:relative;display:block;min-height:190px;height:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.75,.25,1)}
-.service-page .service-flip-card:hover .service-flip-inner,.service-page .service-flip-card:focus-within .service-flip-inner,.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}
-.service-page .service-flip-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 22px;border:1px solid #e2eaf5;border-radius:19px;box-shadow:0 10px 28px rgba(17,42,78,.07);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
-.service-page .service-flip-front{background:#fff}
-.service-page .service-flip-front i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#eaf3ff;color:#2378d2;font-size:20px;margin-bottom:14px}
-.service-page .service-flip-front strong,.service-page .service-flip-back strong{font-size:17px;line-height:1.3;color:#142844}
-.service-page .service-flip-front small{font-size:11px;color:#8291a6;margin-top:10px}
-.service-page .service-flip-back{transform:rotateY(180deg);background:linear-gradient(145deg,#102442,#1d4775);border-color:rgba(255,255,255,.15)}
-.service-page .service-flip-back strong{color:#fff;margin-bottom:10px}
-.service-page .service-flip-back span{font-size:13px;line-height:1.65;color:#e0edfc}
-.service-page .service-flip-back small{font-size:11px;color:#a9d4ff;margin-top:12px}
-.service-page .service-flip-card summary:focus-visible .service-flip-face{outline:3px solid #3185df;outline-offset:3px}
-@media(hover:none){.service-page .service-flip-card:hover .service-flip-inner{transform:none}.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}}
-@media(prefers-reduced-motion:reduce){.service-page .service-flip-inner{transition:none}}
-
-
 </style>
 </head>
 <body class="service-page">
@@ -197,8 +176,15 @@
  <div class="container">
   <div class="service-section-heading"><span class="service-kicker">Sunucu hizmetlerimiz</span><h2>İhtiyacınıza uygun sunucu ve sanallaştırma çözümleri</h2></div>
   <div class="service-feature-grid">
-
-</div>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-brands fa-windows"></i><strong>Windows Server</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Windows Server</strong><span>Windows Server kurulumu, temel rollerin yapılandırılması ve sistem ayarlarının düzenlenmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-brands fa-linux"></i><strong>Linux Server</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Linux Server</strong><span>İhtiyaca uygun Linux sunucu kurulumu, temel servis ve erişim ayarlarının yapılandırılması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-users-gear"></i><strong>Active Directory</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Active Directory</strong><span>Merkezi kullanıcı, grup, bilgisayar ve yetki yönetimi için etki alanı altyapısı kurulumu.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-cubes"></i><strong>Hyper-V sanallaştırma</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Hyper-V sanallaştırma</strong><span>Uygun donanım üzerinde sanal makinelerin ve sanal ağ bileşenlerinin planlanması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-layer-group"></i><strong>VMware çözümleri</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>VMware çözümleri</strong><span>İhtiyaca ve mevcut lisans/donanım koşullarına uygun VMware sanallaştırma yapılandırması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-folder-tree"></i><strong>Dosya ve paylaşım sunucusu</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Dosya ve paylaşım sunucusu</strong><span>Ortak klasörler, erişim izinleri ve departman bazlı dosya paylaşım yapısının düzenlenmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-screwdriver-wrench"></i><strong>Sunucu bakım ve yönetimi</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Sunucu bakım ve yönetimi</strong><span>Mevcut sunucuların kontrolü, yapılandırma incelemesi ve sorun giderme desteği.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-diagram-project"></i><strong>Altyapı danışmanlığı</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Altyapı danışmanlığı</strong><span>Kullanıcı sayısı, uygulamalar, kapasite ve büyüme ihtiyacına göre çözüm planlaması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+  </div>
  </div>
 </section>
 <section class="service-section service-process">
