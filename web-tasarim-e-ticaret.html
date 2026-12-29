@@ -104,6 +104,27 @@
 @media(max-width:900px){.service-page .service-intro-grid{grid-template-columns:1fr}.service-page .service-feature-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.service-page .service-hero{padding:125px 0 65px}.service-page .service-hero:before{background-position:58% center}.service-page .service-hero p{font-size:16px}.service-page .service-section{padding:58px 0}.service-page .service-photo,.service-page .service-photo img{min-height:270px}.service-page .service-feature-grid,.service-page .service-process-grid{grid-template-columns:1fr}.service-page .service-trust span{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.service-page *, .service-page *:before,.service-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Network service flip cards */
+.service-page .service-flip-grid{perspective:1200px}
+.service-page .service-flip-card{min-width:0;min-height:190px;background:transparent;border:0;box-shadow:none;padding:0;perspective:1200px}
+.service-page .service-flip-card summary{display:block;list-style:none;cursor:pointer;height:100%;min-height:190px;outline:none}
+.service-page .service-flip-card summary::-webkit-details-marker{display:none}
+.service-page .service-flip-inner{position:relative;display:block;min-height:190px;height:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.75,.25,1)}
+.service-page .service-flip-card:hover .service-flip-inner,.service-page .service-flip-card:focus-within .service-flip-inner,.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}
+.service-page .service-flip-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 22px;border:1px solid #e2eaf5;border-radius:19px;box-shadow:0 10px 28px rgba(17,42,78,.07);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.service-page .service-flip-front{background:#fff}
+.service-page .service-flip-front i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#eaf3ff;color:#2378d2;font-size:20px;margin-bottom:14px}
+.service-page .service-flip-front strong,.service-page .service-flip-back strong{font-size:17px;line-height:1.3;color:#142844}
+.service-page .service-flip-front small{font-size:11px;color:#8291a6;margin-top:10px}
+.service-page .service-flip-back{transform:rotateY(180deg);background:linear-gradient(145deg,#102442,#1d4775);border-color:rgba(255,255,255,.15)}
+.service-page .service-flip-back strong{color:#fff;margin-bottom:10px}
+.service-page .service-flip-back span{font-size:13px;line-height:1.65;color:#e0edfc}
+.service-page .service-flip-back small{font-size:11px;color:#a9d4ff;margin-top:12px}
+.service-page .service-flip-card summary:focus-visible .service-flip-face{outline:3px solid #3185df;outline-offset:3px}
+@media(hover:none){.service-page .service-flip-card:hover .service-flip-inner{transform:none}.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.service-page .service-flip-inner{transition:none}}
+
+
 </style>
 </head>
 <body class="service-page">
@@ -154,15 +175,15 @@
 <section class="service-section" style="background:#f1f6fc">
  <div class="container">
   <div class="service-section-heading"><span class="service-kicker">Web tasarım hizmetlerimiz</span><h2>İşletmenize uygun dijital çözümler</h2></div>
-  <div class="service-feature-grid">
-   <article class="service-feature"><i class="fa-solid fa-building"></i><h3>Kurumsal web sitesi</h3><p>İşletmenizin hizmetlerini, iletişim bilgilerini ve kurumsal kimliğini yansıtan web sitesi.</p></article>
-   <article class="service-feature"><i class="fa-brands fa-wordpress"></i><h3>WordPress tasarım</h3><p>İçeriklerinizi kolayca yönetebileceğiniz WordPress tabanlı site kurulumu ve tasarımı.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-mobile-screen"></i><h3>Mobil uyumlu tasarım</h3><p>Masaüstü, tablet ve telefon ekranlarında kullanılabilir sayfa düzenleri.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-cart-shopping"></i><h3>E-ticaret sitesi</h3><p>Ürünlerin sergilenmesi, kategori yapısı ve çevrimiçi satış süreçleri için site kurulumu.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-arrows-rotate"></i><h3>Web sitesi yenileme</h3><p>Mevcut sitenin tasarım, içerik ve kullanılabilirlik açısından güncellenmesi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-magnifying-glass-chart"></i><h3>Temel SEO düzenlemeleri</h3><p>Sayfa başlıkları, açıklamalar, içerik hiyerarşisi ve teknik temel SEO ayarları.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-envelope"></i><h3>İletişim ve form alanları</h3><p>Telefon, WhatsApp, e-posta ve iletişim formu gibi müşteri temas noktalarının düzenlenmesi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-gauge-high"></i><h3>Performans ve bakım</h3><p>Mevcut sitenin temel performans kontrolleri, içerik güncellemeleri ve teknik bakım desteği.</p></article>
+  <div class="service-feature-grid service-flip-grid">
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-building"></i><strong>Kurumsal web sitesi</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Kurumsal web sitesi</strong><span>İşletmenizin hizmetlerini, iletişim bilgilerini ve kurumsal kimliğini yansıtan web sitesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-brands fa-wordpress"></i><strong>WordPress tasarım</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>WordPress tasarım</strong><span>İçeriklerinizi kolayca yönetebileceğiniz WordPress tabanlı site kurulumu ve tasarımı.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-mobile-screen"></i><strong>Mobil uyumlu tasarım</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Mobil uyumlu tasarım</strong><span>Masaüstü, tablet ve telefon ekranlarında kullanılabilir sayfa düzenleri.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-cart-shopping"></i><strong>E-ticaret sitesi</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>E-ticaret sitesi</strong><span>Ürünlerin sergilenmesi, kategori yapısı ve çevrimiçi satış süreçleri için site kurulumu.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-arrows-rotate"></i><strong>Web sitesi yenileme</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Web sitesi yenileme</strong><span>Mevcut sitenin tasarım, içerik ve kullanılabilirlik açısından güncellenmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-magnifying-glass-chart"></i><strong>Temel SEO düzenlemeleri</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Temel SEO düzenlemeleri</strong><span>Sayfa başlıkları, açıklamalar, içerik hiyerarşisi ve teknik temel SEO ayarları.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-envelope"></i><strong>İletişim ve form alanları</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>İletişim ve form alanları</strong><span>Telefon, WhatsApp, e-posta ve iletişim formu gibi müşteri temas noktalarının düzenlenmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-gauge-high"></i><strong>Performans ve bakım</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Performans ve bakım</strong><span>Mevcut sitenin temel performans kontrolleri, içerik güncellemeleri ve teknik bakım desteği.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
   </div>
  </div>
 </section>
