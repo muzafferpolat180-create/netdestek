@@ -104,6 +104,27 @@
 @media(max-width:900px){.service-page .service-intro-grid{grid-template-columns:1fr}.service-page .service-feature-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.service-page .service-hero{padding:125px 0 65px}.service-page .service-hero:before{background-position:58% center}.service-page .service-hero p{font-size:16px}.service-page .service-section{padding:58px 0}.service-page .service-photo,.service-page .service-photo img{min-height:270px}.service-page .service-feature-grid,.service-page .service-process-grid{grid-template-columns:1fr}.service-page .service-trust span{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.service-page *, .service-page *:before,.service-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Network service flip cards */
+.service-page .service-flip-grid{perspective:1200px}
+.service-page .service-flip-card{min-width:0;min-height:190px;background:transparent;border:0;box-shadow:none;padding:0;perspective:1200px}
+.service-page .service-flip-card summary{display:block;list-style:none;cursor:pointer;height:100%;min-height:190px;outline:none}
+.service-page .service-flip-card summary::-webkit-details-marker{display:none}
+.service-page .service-flip-inner{position:relative;display:block;min-height:190px;height:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.75,.25,1)}
+.service-page .service-flip-card:hover .service-flip-inner,.service-page .service-flip-card:focus-within .service-flip-inner,.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}
+.service-page .service-flip-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 22px;border:1px solid #e2eaf5;border-radius:19px;box-shadow:0 10px 28px rgba(17,42,78,.07);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.service-page .service-flip-front{background:#fff}
+.service-page .service-flip-front i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#eaf3ff;color:#2378d2;font-size:20px;margin-bottom:14px}
+.service-page .service-flip-front strong,.service-page .service-flip-back strong{font-size:17px;line-height:1.3;color:#142844}
+.service-page .service-flip-front small{font-size:11px;color:#8291a6;margin-top:10px}
+.service-page .service-flip-back{transform:rotateY(180deg);background:linear-gradient(145deg,#102442,#1d4775);border-color:rgba(255,255,255,.15)}
+.service-page .service-flip-back strong{color:#fff;margin-bottom:10px}
+.service-page .service-flip-back span{font-size:13px;line-height:1.65;color:#e0edfc}
+.service-page .service-flip-back small{font-size:11px;color:#a9d4ff;margin-top:12px}
+.service-page .service-flip-card summary:focus-visible .service-flip-face{outline:3px solid #3185df;outline-offset:3px}
+@media(hover:none){.service-page .service-flip-card:hover .service-flip-inner{transform:none}.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.service-page .service-flip-inner{transition:none}}
+
+
 </style>
 </head>
 <body class="service-page">
@@ -154,15 +175,15 @@
 <section class="service-section" style="background:#f1f6fc">
  <div class="container">
   <div class="service-section-heading"><span class="service-kicker">Bulut hizmetlerimiz</span><h2>İşletmenizin çalışma düzenine uygun çözümler</h2></div>
-  <div class="service-feature-grid">
-   <article class="service-feature"><i class="fa-brands fa-microsoft"></i><h3>Microsoft 365 kurulumu</h3><p>İşletmenizin ihtiyacına uygun Microsoft 365 ortamı ve uygulama kurulum desteği.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-envelope"></i><h3>Kurumsal e-posta</h3><p>Alan adınıza bağlı e-posta hesaplarının ve istemci bağlantılarının yapılandırılması.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-users"></i><h3>Kullanıcı ve lisans yönetimi</h3><p>Microsoft 365 kullanıcı hesapları, roller ve mevcut lisansların düzenlenmesine destek.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-cloud-arrow-up"></i><h3>OneDrive ve dosya paylaşımı</h3><p>Bulut dosya depolama ve kullanıcıların ortak çalışmasına yönelik temel yapılandırma.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-people-group"></i><h3>Teams yapılandırması</h3><p>Çevrimiçi toplantı ve ekip iletişimi için uygulama kurulumu ve temel ayarlar.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-server"></i><h3>Bulut sunucu çözümleri</h3><p>İşletmenizin uygulama ve erişim ihtiyacına göre bulut sunucu seçeneklerinin değerlendirilmesi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-right-to-bracket"></i><h3>Uzaktan erişim</h3><p>Uygun güvenlik koşullarında çalışanların iş kaynaklarına uzaktan erişiminin yapılandırılması.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-shield-halved"></i><h3>Güvenlik ve hesap ayarları</h3><p>Hesap güvenliği, çok faktörlü kimlik doğrulama ve erişim seçeneklerinin yapılandırılması.</p></article>
+  <div class="service-feature-grid service-flip-grid">
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-brands fa-microsoft"></i><strong>Microsoft 365 kurulumu</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Microsoft 365 kurulumu</strong><span>İşletmenizin ihtiyacına uygun Microsoft 365 ortamı ve uygulama kurulum desteği.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-envelope"></i><strong>Kurumsal e-posta</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Kurumsal e-posta</strong><span>Alan adınıza bağlı e-posta hesaplarının ve istemci bağlantılarının yapılandırılması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-users"></i><strong>Kullanıcı ve lisans yönetimi</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Kullanıcı ve lisans yönetimi</strong><span>Microsoft 365 kullanıcı hesapları, roller ve mevcut lisansların düzenlenmesine destek.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-cloud-arrow-up"></i><strong>OneDrive ve dosya paylaşımı</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>OneDrive ve dosya paylaşımı</strong><span>Bulut dosya depolama ve kullanıcıların ortak çalışmasına yönelik temel yapılandırma.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-people-group"></i><strong>Teams yapılandırması</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Teams yapılandırması</strong><span>Çevrimiçi toplantı ve ekip iletişimi için uygulama kurulumu ve temel ayarlar.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-server"></i><strong>Bulut sunucu çözümleri</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Bulut sunucu çözümleri</strong><span>İşletmenizin uygulama ve erişim ihtiyacına göre bulut sunucu seçeneklerinin değerlendirilmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-right-to-bracket"></i><strong>Uzaktan erişim</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Uzaktan erişim</strong><span>Uygun güvenlik koşullarında çalışanların iş kaynaklarına uzaktan erişiminin yapılandırılması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-shield-halved"></i><strong>Güvenlik ve hesap ayarları</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Güvenlik ve hesap ayarları</strong><span>Hesap güvenliği, çok faktörlü kimlik doğrulama ve erişim seçeneklerinin yapılandırılması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
   </div>
  </div>
 </section>
