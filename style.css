@@ -1527,3 +1527,132 @@ footer a:hover{
     .home-proof-grid{grid-template-columns:1fr;gap:5px;}
     .home-proof-item{justify-content:flex-start;padding:10px 8px;}
 }
+
+
+/* ==========================================================
+   HOMEPAGE POLISH: REFERENCES + ABOUT
+   Scoped to the homepage sections only.
+==========================================================*/
+
+/* References: larger, balanced logo tiles */
+#referanslar .section-title{
+    margin-bottom:52px;
+}
+#referanslar .refs{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    align-items:stretch;
+    justify-items:stretch;
+    gap:26px;
+    width:min(100%,920px);
+    margin:0 auto;
+}
+#referanslar .refs img{
+    width:100%;
+    height:170px;
+    padding:26px 34px;
+    object-fit:contain;
+    border:1px solid #e5edf8;
+    border-radius:24px;
+    background:linear-gradient(145deg,#fff 0%,#fafdff 100%);
+    box-shadow:0 14px 34px rgba(15,23,42,.075);
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+#referanslar .refs img:hover{
+    transform:translateY(-7px);
+    border-color:#c7ddfb;
+    box-shadow:0 22px 44px rgba(37,99,235,.13);
+}
+
+/* About: more breathing room and readable copy */
+#hakkimizda .section-title{
+    margin-bottom:48px;
+}
+#hakkimizda .about-grid{
+    grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+    gap:58px;
+    align-items:center;
+    width:min(100%,1120px);
+    margin:0 auto;
+}
+#hakkimizda .about-text{
+    padding:8px 0;
+}
+#hakkimizda .about-text p{
+    font-size:18px;
+    line-height:1.95;
+    color:#475569;
+    margin-bottom:24px;
+    max-width:620px;
+}
+#hakkimizda .about-text p:last-child{
+    margin-bottom:0;
+}
+#hakkimizda .about-list{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:16px;
+}
+#hakkimizda .about-list div{
+    min-height:72px;
+    display:flex;
+    align-items:center;
+    padding:19px 20px;
+    border:1px solid #e5edf8;
+    border-radius:18px;
+    background:linear-gradient(145deg,#fff 0%,#f9fbff 100%);
+    box-shadow:0 10px 26px rgba(15,23,42,.055);
+    font-size:15px;
+    line-height:1.5;
+    font-weight:700;
+    color:#1e293b;
+    transition:transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+#hakkimizda .about-list div:hover{
+    transform:translateY(-5px);
+    border-color:#c7ddfb;
+    box-shadow:0 18px 34px rgba(37,99,235,.10);
+}
+#hakkimizda .about-list i{
+    flex:0 0 auto;
+    margin-right:12px;
+    color:#2385e8;
+    font-size:17px;
+}
+
+@media(max-width:900px){
+    #referanslar .refs{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        max-width:700px;
+    }
+    #hakkimizda .about-grid{
+        grid-template-columns:1fr;
+        gap:32px;
+    }
+    #hakkimizda .about-text p{
+        max-width:none;
+    }
+}
+@media(max-width:560px){
+    #referanslar .refs{
+        grid-template-columns:1fr 1fr;
+        gap:14px;
+    }
+    #referanslar .refs img{
+        height:125px;
+        padding:18px;
+        border-radius:18px;
+    }
+    #hakkimizda .about-list{
+        grid-template-columns:1fr;
+        gap:12px;
+    }
+    #hakkimizda .about-list div{
+        min-height:62px;
+        padding:16px 18px;
+        font-size:14px;
+    }
+    #hakkimizda .about-text p{
+        font-size:16px;
+        line-height:1.85;
+    }
+}
