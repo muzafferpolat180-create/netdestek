@@ -104,6 +104,27 @@
 @media(max-width:900px){.service-page .service-intro-grid{grid-template-columns:1fr}.service-page .service-feature-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.service-page .service-hero{padding:125px 0 65px}.service-page .service-hero:before{background-position:58% center}.service-page .service-hero p{font-size:16px}.service-page .service-section{padding:58px 0}.service-page .service-photo,.service-page .service-photo img{min-height:270px}.service-page .service-feature-grid,.service-page .service-process-grid{grid-template-columns:1fr}.service-page .service-trust span{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.service-page *, .service-page *:before,.service-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Network service flip cards */
+.service-page .service-flip-grid{perspective:1200px}
+.service-page .service-flip-card{min-width:0;min-height:190px;background:transparent;border:0;box-shadow:none;padding:0;perspective:1200px}
+.service-page .service-flip-card summary{display:block;list-style:none;cursor:pointer;height:100%;min-height:190px;outline:none}
+.service-page .service-flip-card summary::-webkit-details-marker{display:none}
+.service-page .service-flip-inner{position:relative;display:block;min-height:190px;height:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.75,.25,1)}
+.service-page .service-flip-card:hover .service-flip-inner,.service-page .service-flip-card:focus-within .service-flip-inner,.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}
+.service-page .service-flip-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 22px;border:1px solid #e2eaf5;border-radius:19px;box-shadow:0 10px 28px rgba(17,42,78,.07);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.service-page .service-flip-front{background:#fff}
+.service-page .service-flip-front i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#eaf3ff;color:#2378d2;font-size:20px;margin-bottom:14px}
+.service-page .service-flip-front strong,.service-page .service-flip-back strong{font-size:17px;line-height:1.3;color:#142844}
+.service-page .service-flip-front small{font-size:11px;color:#8291a6;margin-top:10px}
+.service-page .service-flip-back{transform:rotateY(180deg);background:linear-gradient(145deg,#102442,#1d4775);border-color:rgba(255,255,255,.15)}
+.service-page .service-flip-back strong{color:#fff;margin-bottom:10px}
+.service-page .service-flip-back span{font-size:13px;line-height:1.65;color:#e0edfc}
+.service-page .service-flip-back small{font-size:11px;color:#a9d4ff;margin-top:12px}
+.service-page .service-flip-card summary:focus-visible .service-flip-face{outline:3px solid #3185df;outline-offset:3px}
+@media(hover:none){.service-page .service-flip-card:hover .service-flip-inner{transform:none}.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.service-page .service-flip-inner{transition:none}}
+
+
 </style>
 </head>
 <body class="service-page">
@@ -155,14 +176,14 @@
  <div class="container">
   <div class="service-section-heading"><span class="service-kicker">Güvenlik hizmetlerimiz</span><h2>İhtiyacınıza uygun kamera ve alarm çözümleri</h2></div>
   <div class="service-feature-grid">
-   <article class="service-feature"><i class="fa-solid fa-video"></i><h3>IP kamera sistemleri</h3><p>İç ve dış alanlar için uygun kamera türü, görüş açısı ve bağlantı altyapısının planlanması.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-hard-drive"></i><h3>NVR / DVR kurulumu</h3><p>Kamera kayıt cihazlarının kurulumu, kanal ayarları ve kayıt depolama yapılandırması.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-mobile-screen-button"></i><h3>Uzaktan izleme</h3><p>Uygun cihaz ve ağ koşullarında telefon veya bilgisayar üzerinden canlı izleme ve kayıt erişimi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-bell"></i><h3>Alarm sistemleri</h3><p>İhtiyaca uygun alarm paneli, hareket ve kapı/pencere algılayıcılarının yapılandırılması.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-user-clock"></i><h3>Personel takip (PDKS)</h3><p>Personel giriş-çıkış takibi için kartlı veya uygun biyometrik geçiş sistemlerinin kurulumu.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-camera-rotate"></i><h3>Mevcut sistem bakımı</h3><p>Görüntü kaybı, bağlantı, kayıt ve uzaktan erişim sorunlarının incelenmesi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-network-wired"></i><h3>PoE ve kamera ağı</h3><p>Uygun PoE switch, kablolama ve IP adresleme altyapısının düzenlenmesi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-magnifying-glass"></i><h3>Sistem kontrolü</h3><p>Kamera görüntüsü, kayıt durumu, disk kapasitesi ve temel erişim ayarlarının kontrolü.</p></article>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-video"></i><strong>IP kamera sistemleri</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>IP kamera sistemleri</strong><span>İç ve dış alanlar için uygun kamera türü, görüş açısı ve bağlantı altyapısının planlanması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-hard-drive"></i><strong>NVR / DVR kurulumu</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>NVR / DVR kurulumu</strong><span>Kamera kayıt cihazlarının kurulumu, kanal ayarları ve kayıt depolama yapılandırması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-mobile-screen-button"></i><strong>Uzaktan izleme</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Uzaktan izleme</strong><span>Uygun cihaz ve ağ koşullarında telefon veya bilgisayar üzerinden canlı izleme ve kayıt erişimi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-bell"></i><strong>Alarm sistemleri</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Alarm sistemleri</strong><span>İhtiyaca uygun alarm paneli, hareket ve kapı/pencere algılayıcılarının yapılandırılması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-user-clock"></i><strong>Personel takip (PDKS)</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Personel takip (PDKS)</strong><span>Personel giriş-çıkış takibi için kartlı veya uygun biyometrik geçiş sistemlerinin kurulumu.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-camera-rotate"></i><strong>Mevcut sistem bakımı</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Mevcut sistem bakımı</strong><span>Görüntü kaybı, bağlantı, kayıt ve uzaktan erişim sorunlarının incelenmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-network-wired"></i><strong>PoE ve kamera ağı</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>PoE ve kamera ağı</strong><span>Uygun PoE switch, kablolama ve IP adresleme altyapısının düzenlenmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-magnifying-glass"></i><strong>Sistem kontrolü</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Sistem kontrolü</strong><span>Kamera görüntüsü, kayıt durumu, disk kapasitesi ve temel erişim ayarlarının kontrolü.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
   </div>
  </div>
 </section>
