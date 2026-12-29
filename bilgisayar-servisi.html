@@ -105,6 +105,27 @@
 @media(max-width:900px){.service-page .service-intro-grid{grid-template-columns:1fr}.service-page .service-feature-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.service-page .service-hero{padding:125px 0 65px}.service-page .service-hero:before{background-position:58% center}.service-page .service-hero p{font-size:16px}.service-page .service-section{padding:58px 0}.service-page .service-photo,.service-page .service-photo img{min-height:270px}.service-page .service-feature-grid,.service-page .service-process-grid{grid-template-columns:1fr}.service-page .service-trust span{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.service-page *, .service-page *:before,.service-page *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Network service flip cards */
+.service-page .service-flip-grid{perspective:1200px}
+.service-page .service-flip-card{min-width:0;min-height:190px;background:transparent;border:0;box-shadow:none;padding:0;perspective:1200px}
+.service-page .service-flip-card summary{display:block;list-style:none;cursor:pointer;height:100%;min-height:190px;outline:none}
+.service-page .service-flip-card summary::-webkit-details-marker{display:none}
+.service-page .service-flip-inner{position:relative;display:block;min-height:190px;height:100%;transform-style:preserve-3d;transition:transform .72s cubic-bezier(.2,.75,.25,1)}
+.service-page .service-flip-card:hover .service-flip-inner,.service-page .service-flip-card:focus-within .service-flip-inner,.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}
+.service-page .service-flip-face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 22px;border:1px solid #e2eaf5;border-radius:19px;box-shadow:0 10px 28px rgba(17,42,78,.07);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.service-page .service-flip-front{background:#fff}
+.service-page .service-flip-front i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#eaf3ff;color:#2378d2;font-size:20px;margin-bottom:14px}
+.service-page .service-flip-front strong,.service-page .service-flip-back strong{font-size:17px;line-height:1.3;color:#142844}
+.service-page .service-flip-front small{font-size:11px;color:#8291a6;margin-top:10px}
+.service-page .service-flip-back{transform:rotateY(180deg);background:linear-gradient(145deg,#102442,#1d4775);border-color:rgba(255,255,255,.15)}
+.service-page .service-flip-back strong{color:#fff;margin-bottom:10px}
+.service-page .service-flip-back span{font-size:13px;line-height:1.65;color:#e0edfc}
+.service-page .service-flip-back small{font-size:11px;color:#a9d4ff;margin-top:12px}
+.service-page .service-flip-card summary:focus-visible .service-flip-face{outline:3px solid #3185df;outline-offset:3px}
+@media(hover:none){.service-page .service-flip-card:hover .service-flip-inner{transform:none}.service-page .service-flip-card[open] .service-flip-inner{transform:rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.service-page .service-flip-inner{transition:none}}
+
+
 </style>
 </head>
 <body class="service-page">
@@ -157,14 +178,14 @@
  <div class="container">
   <div class="service-section-heading"><span class="service-kicker">Hizmetlerimiz</span><h2>Bilgisayar servisinde sunduğumuz çözümler</h2></div>
   <div class="service-feature-grid">
-   <article class="service-feature"><i class="fa-solid fa-magnifying-glass-chart"></i><h3>Arıza tespiti</h3><p>Açılmama, donma, performans düşüşü ve donanım sorunlarının kaynağını belirleme.</p></article>
-   <article class="service-feature"><i class="fa-brands fa-windows"></i><h3>Windows kurulumu</h3><p>Windows kurulumu, sürücülerin yüklenmesi ve temel sistem yapılandırması.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-gauge-high"></i><h3>SSD ve RAM yükseltme</h3><p>Uyumlu donanım seçenekleriyle bilgisayarın performansını artırmaya yönelik yükseltmeler.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-fan"></i><h3>Bakım ve ısınma sorunları</h3><p>Soğutma, fan ve genel bakım ihtiyaçlarının kontrol edilmesi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-laptop-medical"></i><h3>Donanım onarımı</h3><p>Masaüstü ve laptoplarda donanım kaynaklı arızaların incelenmesi ve çözüm seçenekleri.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-cloud-arrow-up"></i><h3>Veri yedekleme</h3><p>Önemli dosyalarınız için uygun yedekleme yöntemlerinin belirlenmesi.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-headset"></i><h3>Uzaktan destek</h3><p>Uygun yazılım sorunlarında uzaktan bağlantı ile teknik yardım.</p></article>
-   <article class="service-feature"><i class="fa-solid fa-truck-fast"></i><h3>Yerinde teknik servis</h3><p>Beylikdüzü ve çevre ilçelerde ihtiyaç halinde yerinde destek.</p></article>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-magnifying-glass-chart"></i><strong>Arıza tespiti</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Arıza tespiti</strong><span>Açılmama, donma, performans düşüşü ve donanım sorunlarının kaynağını belirleme.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-brands fa-windows"></i><strong>Windows kurulumu</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Windows kurulumu</strong><span>Windows kurulumu, sürücülerin yüklenmesi ve temel sistem yapılandırması.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-gauge-high"></i><strong>SSD ve RAM yükseltme</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>SSD ve RAM yükseltme</strong><span>Uyumlu donanım seçenekleriyle bilgisayarın performansını artırmaya yönelik yükseltmeler.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-fan"></i><strong>Bakım ve ısınma sorunları</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Bakım ve ısınma sorunları</strong><span>Soğutma, fan ve genel bakım ihtiyaçlarının kontrol edilmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-laptop-medical"></i><strong>Donanım onarımı</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Donanım onarımı</strong><span>Masaüstü ve laptoplarda donanım kaynaklı arızaların incelenmesi ve çözüm seçenekleri.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-cloud-arrow-up"></i><strong>Veri yedekleme</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Veri yedekleme</strong><span>Önemli dosyalarınız için uygun yedekleme yöntemlerinin belirlenmesi.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-headset"></i><strong>Uzaktan destek</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Uzaktan destek</strong><span>Uygun yazılım sorunlarında uzaktan bağlantı ile teknik yardım.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
+   <details class="service-flip-card"><summary><span class="service-flip-inner"><span class="service-flip-face service-flip-front"><i class="fa-solid fa-truck-fast"></i><strong>Yerinde teknik servis</strong><small>Detayları görmek için dokun</small></span><span class="service-flip-face service-flip-back"><strong>Yerinde teknik servis</strong><span>Beylikdüzü ve çevre ilçelerde ihtiyaç halinde yerinde destek.</span><small><i class="fa-solid fa-rotate-left"></i> Ön yüze dön</small></span></span></summary></details>
   </div>
  </div>
 </section>
